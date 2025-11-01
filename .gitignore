@@ -1,34 +1,33 @@
-HELP.md
-target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+# Maven
+/target/
+/.mvn/wrapper/maven-wrapper.jar
 
-### STS ###
+# Gradle
+/build/
+
+# IDEs
+/.idea/
+/*.iml
+/.vscode/
+/.nb-gradle/
+/.settings/
+/*.iws
+/.classpath
+/.project
+
+# STS
 .apt_generated
-.classpath
-.factorypath
-.project
-.settings
 .springBeans
 .sts4-cache
 
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-
-### NetBeans ###
+# NetBeans
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
-### VS Code ###
-.vscode/
+# Environment files
 .env
+
+# Misc
+HELP.md

@@ -1,0 +1,14 @@
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/DTO/NotificationRequest.java
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/NotificationPortalApplication.java
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/config/DotenvConfig.java
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/config/SecurityConfig.java
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/controller/NotificationController.java
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/entity/Notification.java
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/enums/NotificationStatus.java
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/enums/NotificationType.java
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/repository/NotificationRepository.java
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/service/NotificationChannel.java
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/service/NotificationService.java
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/service/SMSNotificationChannel.java
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/service/SmsService.java
+/Users/rko27/Documents/Projects/notificationPortal/src/main/java/com/notificationPortal/notificationPortal/service/WhatsappNotificationChannel.java
